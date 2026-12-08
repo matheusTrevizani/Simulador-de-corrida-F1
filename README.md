@@ -1,4 +1,5 @@
-# 🏎️ Simulador de Corridas F1
+# 🏎️ Simulador de Corridas F1 
+projeto não oficial, sem vínculo com a Fórmula 1 ou suas equipes
 
 Simulador de corridas de Fórmula 1 em **Python**, executado no terminal. Você gerencia equipes e pistas e, na hora da corrida, escolhe piloto e pneu de cada equipe. O clima é sorteado e a estratégia de pneus influencia diretamente o resultado.
 
